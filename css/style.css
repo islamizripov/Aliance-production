@@ -44,13 +44,13 @@ body {
     background-image: url('../img/header-bg.jpg');
     background-size: cover;
     background-repeat: no-repeat;
-    background-position: center;
+    background-position: center bottom -40px;
     position: relative;
 }
 .header-image::before {
     content: "";
     position: absolute;
-    background-color: rgba(41, 45, 51, 0.6);
+    background-color: rgba(41, 45, 51, 0.75);
     top: 0;
     left: 0;
     width: 100%;
@@ -105,7 +105,9 @@ body {
     height: 100%;
 }
 .header-button {
+    flex-shrink: 0;
     height: 100%;
+    padding: 26px 60px;
 }
 .seporator {
     background: #5C8EE6;
@@ -124,14 +126,8 @@ body {
     font-size: 80px;
     line-height: 120%;
     margin: 30px 0;
-}
-.header-text {
-    max-width: 720px;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 160%;
-    margin-bottom: 50px;
+    letter-spacing: 0.8px;
+    word-spacing: -1.6px;
 }
 .header-featueres {
     display: flex;
@@ -144,7 +140,17 @@ body {
 }
 .header-features-item {
     padding: 30px 50px;
+    width: 280px;
     border: 1px solid rgba(235, 235, 240, 0.2);
+}
+.header-featueres-text {
+    max-width: 720px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    margin-bottom: 0;
+    margin-top: 18px;
 }
 .header-features-item:not(:last-child) {
     border-right: none;
